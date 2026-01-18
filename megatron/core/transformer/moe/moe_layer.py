@@ -19,6 +19,7 @@ from megatron.core.transformer.moe.token_dispatcher import (
 )
 from megatron.core.transformer.spec_utils import ModuleSpec, build_module
 from megatron.core.transformer.transformer_config import TransformerConfig
+from megatron.core.transformer.moe.sonicmoe_util import moe_TC_softmax_topk_layer
 
 try:
     import transformer_engine as te  # pylint: disable=unused-import
